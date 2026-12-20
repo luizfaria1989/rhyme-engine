@@ -1,18 +1,12 @@
-# G58_Dividir_e_Conquistar_PA_26.2
+# Rhyme Engine: buscador de rimas
 
-**Número da Lista**: 58<br>
-**Conteúdo da Disciplina**: Dividir e Conquistar<br>
-**Nome da aplicação**: Buscador de rimas<br>
+Buscador de rimas em inglês construído sobre a **triangulação de Delaunay por dividir e conquistar**, com agrupamento por **Kruskal**.
 
-## Alunos
-
-| Matrícula | Aluno |
-| -- | -- |
-| 231011696 | Luiz Guilherme Morais da Costa Faria |
-
-## Apresentação
-
-https://youtu.be/ei_P-oSTYZI
+![C++17](https://img.shields.io/badge/C%2B%2B17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
+![GoogleTest](https://img.shields.io/badge/GoogleTest-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Python (gráficos)](https://img.shields.io/badge/Python_%28gr%C3%A1ficos%29-3776AB?style=for-the-badge&logo=python&logoColor=white)
+[![Apresentação](https://img.shields.io/badge/Apresenta%C3%A7%C3%A3o-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/ei_P-oSTYZI)
 
 ## Sobre
 
@@ -411,3 +405,10 @@ Referências:
 - J. R. Shewchuk. *Adaptive precision floating-point arithmetic and fast robust geometric predicates*. Discrete & Computational Geometry, 18(3):305–363, 1997.
 - L. Kettner, K. Mehlhorn, S. Pion, S. Schirra e C. Yap. *Classroom examples of robustness problems in geometric computations*. Computational Geometry, 40(1):61–78, 2008.
 - T. H. Cormen, C. E. Leiserson, R. L. Rivest e C. Stein. *Introduction to Algorithms*, 3ª ed. MIT Press, 2009 (Teorema Mestre e algoritmo de Kruskal).
+
+## Contexto acadêmico
+
+Trabalho individual da disciplina **Projeto de Algoritmos** (FCTE/UnB, 2026.2), no conteúdo de **Dividir e Conquistar** (lista 58). O desenvolvimento aconteceu no repositório `G58_Dividir_e_Conquistar_PA_26.2`, da organização da disciplina; este repositório guarda uma cópia com o histórico completo de commits.
+
+**Autor**: Luiz Guilherme Morais da Costa Faria<br>
+**Apresentação em vídeo**: [https://youtu.be/ei_P-oSTYZI](https://youtu.be/ei_P-oSTYZI)
