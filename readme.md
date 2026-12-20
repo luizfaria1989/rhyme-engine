@@ -408,7 +408,11 @@ Referências:
 
 ## Contexto acadêmico
 
-Trabalho individual da disciplina **Projeto de Algoritmos** (FCTE/UnB, 2026.2), no conteúdo de **Dividir e Conquistar** (lista 58). O desenvolvimento aconteceu no repositório `G58_Dividir_e_Conquistar_PA_26.2`, da organização da disciplina; este repositório guarda uma cópia com o histórico completo de commits.
+Trabalho individual da disciplina **Projeto de Algoritmos** (FCTE/UnB, 2026.2), no conteúdo de **Dividir e Conquistar** (lista 58). O desenvolvimento aconteceu no repositório [`projeto-de-algoritmos-2026/G58_Dividir_e_Conquistar_PA_26.2`](https://github.com/projeto-de-algoritmos-2026/G58_Dividir_e_Conquistar_PA_26.2), da organização da disciplina; este repositório guarda uma cópia com o histórico completo de commits.
 
 **Autor**: Luiz Guilherme Morais da Costa Faria<br>
 **Apresentação em vídeo**: [https://youtu.be/ei_P-oSTYZI](https://youtu.be/ei_P-oSTYZI)
+
+## Licença
+
+O código deste projeto está sob a [licença MIT](LICENSE). Os arquivos de terceiros incluídos no repositório seguem as próprias licenças, indicadas neste README.
