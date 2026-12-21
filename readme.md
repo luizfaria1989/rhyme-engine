@@ -2,11 +2,19 @@
 
 Buscador de rimas em inglês construído sobre a **triangulação de Delaunay por dividir e conquistar**, com agrupamento por **Kruskal**.
 
+[![Build](https://img.shields.io/github/actions/workflow/status/luizfaria1989/rhyme-engine/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=build)](https://github.com/luizfaria1989/rhyme-engine/actions/workflows/ci.yml)
 ![C++17](https://img.shields.io/badge/C%2B%2B17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
 ![GoogleTest](https://img.shields.io/badge/GoogleTest-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![Python (gráficos)](https://img.shields.io/badge/Python_%28gr%C3%A1ficos%29-3776AB?style=for-the-badge&logo=python&logoColor=white)
 [![Apresentação](https://img.shields.io/badge/Apresenta%C3%A7%C3%A3o-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/ei_P-oSTYZI)
+
+## Destaques
+
+- **Θ(n log n) confirmado na prática:** o tempo dividido por n·log₂ n fica em torno de 70 ns enquanto n cresce 128 vezes, de 1 mil a 128 mil pontos.
+- **Kruskal cerca de 200 vezes mais rápido** sobre a triangulação de Delaunay do que sobre o grafo completo, chegando exatamente aos mesmos grupos.
+- **135 mil palavras prontas para consulta em menos de 150 ms**, da leitura do dicionário à triangulação e aos grupos.
+- **79 testes em GoogleTest**, com oráculos de força bruta, rodados no CI em Linux e macOS e também com AddressSanitizer e UBSan.
 
 ## Sobre
 
