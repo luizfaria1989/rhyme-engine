@@ -1,6 +1,11 @@
 cmake_minimum_required(VERSION 3.20)
 project(G58_Dividir_e_Conquistar_PA_26_2 LANGUAGES C CXX)
 
+# predicates.c (Shewchuk) usa declarações de função no estilo K&R, que o C23 não aceita.
+# Fixar o C11 mantém o build funcionando em compiladores que usam C23 por padrão (GCC 15+).
+set(CMAKE_C_STANDARD 11)
+set(CMAKE_C_STANDARD_REQUIRED ON)
+
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
