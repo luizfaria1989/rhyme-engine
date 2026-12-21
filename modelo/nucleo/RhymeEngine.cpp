@@ -4,6 +4,7 @@
 
 #include <queue>
 #include <functional>
+#include <algorithm>
 
 using modelo::nucleo::RhymeIndex;
 using modelo::nucleo::Phoneme;
