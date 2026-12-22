@@ -45,4 +45,4 @@ if (EXISTS ${CMAKE_CURRENT_SOURCE_DIR}/tests/CMakeLists.txt)
     add_subdirectory(tests)
 endif ()
 
-set_source_files_properties(modelo/geometria/predicates.c PROPERTIES COMPILE_OPTIONS "-w;-fno-sanitize=address")
+set_source_files_properties(modelo/geometria/predicates.c PROPERTIES COMPILE_OPTIONS "-w;-fno-sanitize=address;-ffp-contract=off")
